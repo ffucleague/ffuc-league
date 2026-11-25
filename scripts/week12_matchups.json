@@ -1,0 +1,97 @@
+[
+  {
+    "matchup_id": 4,
+    "team1": {
+      "roster_id": 1,
+      "manager_name": "Mark",
+      "team_name": "CountryRoads,Take Mahomes",
+      "wins": 7,
+      "losses": 4,
+      "fpts": 1344.72
+    },
+    "team2": {
+      "roster_id": 9,
+      "manager_name": "Alex",
+      "team_name": "League Median Advocate \ud83d\uddf3",
+      "wins": 4,
+      "losses": 7,
+      "fpts": 1339.7
+    }
+  },
+  {
+    "matchup_id": 2,
+    "team1": {
+      "roster_id": 2,
+      "manager_name": "Joey",
+      "team_name": "TheGreatSwagsby",
+      "wins": 6,
+      "losses": 5,
+      "fpts": 1329.52
+    },
+    "team2": {
+      "roster_id": 7,
+      "manager_name": "Arnulfo",
+      "team_name": "MyDakMakesHerWaddle",
+      "wins": 8,
+      "losses": 3,
+      "fpts": 1356.66
+    }
+  },
+  {
+    "matchup_id": 1,
+    "team1": {
+      "roster_id": 3,
+      "manager_name": "Pedro",
+      "team_name": "I Didn\u2019t Hear No Bell",
+      "wins": 3,
+      "losses": 8,
+      "fpts": 1044.18
+    },
+    "team2": {
+      "roster_id": 5,
+      "manager_name": "Eric",
+      "team_name": "Show me dem TDs",
+      "wins": 5,
+      "losses": 6,
+      "fpts": 1239.68
+    }
+  },
+  {
+    "matchup_id": 5,
+    "team1": {
+      "roster_id": 4,
+      "manager_name": "Franky",
+      "team_name": "CULT OF THE LAMB",
+      "wins": 5,
+      "losses": 6,
+      "fpts": 1450.84
+    },
+    "team2": {
+      "roster_id": 10,
+      "manager_name": "Robert",
+      "team_name": "WE NOT GOIN\u2019 BACK 2 BACK",
+      "wins": 4,
+      "losses": 7,
+      "fpts": 1295.44
+    }
+  },
+  {
+    "matchup_id": 3,
+    "team1": {
+      "roster_id": 6,
+      "manager_name": "Herrador",
+      "team_name": "Brock To The Future",
+      "wins": 5,
+      "losses": 6,
+      "fpts": 1396.08
+    },
+    "team2": {
+      "roster_id": 8,
+      "manager_name": "iRob",
+      "team_name": "Njigbas in Paris",
+      "wins": 8,
+      "losses": 3,
+      "fpts": 1437.56
+    }
+  }
+]

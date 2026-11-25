@@ -68,5 +68,19 @@
       "template_id": "forrest_field_sprint",
       "manager": "eric"
     }
+  },
+  "week_11": {
+    "high_roller": {
+      "template_id": "wolf_chest_thump",
+      "manager": "arnulfo"
+    },
+    "heartbreak": {
+      "template_id": "homelander_stress",
+      "manager": "franky"
+    },
+    "toilet_runner": {
+      "template_id": "forrest_gump_run",
+      "manager": "alex"
+    }
   }
 }
