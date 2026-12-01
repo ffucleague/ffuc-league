@@ -82,5 +82,19 @@
       "template_id": "forrest_gump_run",
       "manager": "alex"
     }
+  },
+  "week_12": {
+    "high_roller": {
+      "template_id": "ric_flair_wooo",
+      "manager": "arnulfo"
+    },
+    "heartbreak": {
+      "template_id": "ben_affleck_smoking",
+      "manager": "robert"
+    },
+    "toilet_runner": {
+      "template_id": "jack_sparrow_run",
+      "manager": "joey"
+    }
   }
 }
