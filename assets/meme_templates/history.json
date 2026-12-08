@@ -96,5 +96,19 @@
       "template_id": "jack_sparrow_run",
       "manager": "joey"
     }
+  },
+  "week_13": {
+    "high_roller": {
+      "template_id": "salt_bae",
+      "manager": "arnulfo"
+    },
+    "heartbreak": {
+      "template_id": "dazn_waiting",
+      "manager": "herrador"
+    },
+    "toilet_runner": {
+      "template_id": "empty_wallet_broke",
+      "manager": "pedro"
+    }
   }
 }
