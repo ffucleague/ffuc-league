@@ -110,5 +110,19 @@
       "template_id": "empty_wallet_broke",
       "manager": "pedro"
     }
+  },
+  "week_14": {
+    "high_roller": {
+      "template_id": "paid_off_cash",
+      "manager": "robert"
+    },
+    "heartbreak": {
+      "template_id": "walter_white_collapse",
+      "manager": "eric"
+    },
+    "toilet_runner": {
+      "template_id": "phoebe_running",
+      "manager": "joey"
+    }
   }
 }
