@@ -30,20 +30,19 @@ def get_player_label(pid):
     return name, pos, team
 
 # -------------------------------------------------------------
-# 1. NEW NAV PILLS (11 SLIDES FOR WEEK 14 / PLAYOFFS KICKOFF!)
+# 1. NEW NAV PILLS (10 SLIDES FOR WEEK 14 / PLAYOFFS KICKOFF!)
 # -------------------------------------------------------------
 new_nav_pills = """<nav class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-1">
         <button onclick="goToSlide(0)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-amber-500 text-slate-950 font-bold">1. 🏆 Awards</button>
         <button onclick="goToSlide(1)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">2. 🏛️ Final Standings</button>
-        <button onclick="goToSlide(2)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">3. 💵 $10 Bounty</button>
+        <button onclick="goToSlide(2)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">3. 💵 $140 Bounties</button>
         <button onclick="goToSlide(3)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">4. 🍻 Official 5K Loser</button>
         <button onclick="goToSlide(4)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">5. 🍀 Season Luck</button>
         <button onclick="goToSlide(5)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">6. 📈 Playoff Power</button>
         <button onclick="goToSlide(6)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">7. 💰 Playoff FAAB</button>
         <button onclick="goToSlide(7)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">8. 🎯 $45 Champ: iRob</button>
-        <button onclick="goToSlide(8)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">9. 💥 Booms & Busts</button>
-        <button onclick="goToSlide(9)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">10. ⚔️ Wk 14 Finals</button>
-        <button onclick="goToSlide(10)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">11. 🏆 PLAYOFF BRACKET</button>
+        <button onclick="goToSlide(8)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">9. ⚔️ Wk 14 Finals</button>
+        <button onclick="goToSlide(9)" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition bg-slate-900 text-slate-400 hover:text-white">10. 🏆 PLAYOFF BRACKET</button>
       </nav>"""
 
 # -------------------------------------------------------------
@@ -59,7 +58,7 @@ slide_0 = """      <!-- SLIDE 0: HARDWARE & ROASTS -->
             <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">🏆 Playoff Kickoff &amp; Finale Honors</h2>
             <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Arnulfo (#1) &amp; iRob (#2) lock Byes, iRob wins the $45 Pick-Em Crown, Pedro is officially the 5K Runner, and Round 1 begins!</p>
           </div>
-          <button onclick="goToSlide(10)" class="text-xs bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono font-black px-3.5 py-2 rounded-lg shadow transition whitespace-nowrap">
+          <button onclick="goToSlide(9)" class="text-xs bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono font-black px-3.5 py-2 rounded-lg shadow transition whitespace-nowrap">
             🏆 View Playoff Bracket ➔
           </button>
         </div>
@@ -267,50 +266,105 @@ slide_1 = f"""      <!-- SLIDE 1: FINAL REGULAR SEASON STANDINGS -->
       </section>"""
 
 # -------------------------------------------------------------
-# SLIDE 2: FINAL $10 WEEKLY BOUNTY (MOST POINTS IN A LOSS)
+# SLIDE 2: COMPLETE 2026 WEEKLY BOUNTY LEDGER (WEEKS 1–14 • $140 TOTAL)
 # -------------------------------------------------------------
-loss_rows = []
-for idx, ls in enumerate(losing_scores, 1):
-    hi = "bg-emerald-950/40 border-l-2 border-emerald-400" if idx == 1 else ""
-    badge = '<span class="px-2 py-0.5 rounded bg-emerald-500 text-slate-950 font-black text-[10px]">$10 WINNER</span>' if idx == 1 else f'<span class="text-slate-500 font-mono">#{idx}</span>'
-    loss_rows.append(f"""                <tr class="border-b border-slate-800/60 {hi}">
-                  <td class="py-2.5 px-3 font-mono font-bold">{badge}</td>
-                  <td class="py-2.5 px-3 font-bold text-white">{ls['team']}</td>
-                  <td class="py-2.5 px-3 text-slate-300">{ls['manager']}</td>
-                  <td class="py-2.5 px-3 font-mono font-black text-emerald-400 text-right">{ls['points']:.2f} PTS</td>
+bounty_totals = [
+    ("iRob", 30, "Wk 4, Wk 5, Wk 9"),
+    ("Arnulfo", 25, "Wk 3, Wk 7, Wk 13 (Tie)"),
+    ("Pedro", 25, "Wk 6, Wk 12, Wk 13 (Tie)"),
+    ("Mark", 20, "Wk 1, Wk 8"),
+    ("Eric", 20, "Wk 2, Wk 14"),
+    ("Joey", 10, "Wk 10"),
+    ("Franky", 10, "Wk 11"),
+]
+
+bounty_ledger = [
+    (1, "Most Points", "Mark", "167.56 PTS", "$10"),
+    (2, "Highest QB", "Eric", "Josh Allen (40.82 PTS)", "$10"),
+    (3, "Highest RB", "Arnulfo", "Jahmyr Gibbs (37.90 PTS)", "$10"),
+    (4, "Highest WR", "iRob", "Tetairoa McMillan (38.20 PTS)", "$10"),
+    (5, "Highest TE", "iRob", "Isaiah Likely (26.90 PTS)", "$10"),
+    (6, "Highest DEF", "Pedro", "Kansas City Chiefs DEF (16.00 PTS)", "$10"),
+    (7, "Narrowest Win", "Arnulfo", "2.98-PT Margin (def. Eric)", "$10"),
+    (8, "Biggest Blowout", "Mark", "45.38-PT Margin (def. Robert)", "$10"),
+    (9, "Highest QB", "iRob", "Joe Burrow (29.54 PTS)", "$10"),
+    (10, "Highest RB", "Joey", "Christian McCaffrey (44.30 PTS)", "$10"),
+    (11, "Highest WR", "Franky", "CeeDee Lamb (24.70 PTS)", "$10"),
+    (12, "Highest TE", "Pedro", "T.J. Hockenson (15.80 PTS)", "$10"),
+    (13, "Highest DEF", "Pedro & Arnulfo", "CHI DEF & PHI DEF (15.00 PTS Tie)", "$5 / $5"),
+    (14, "Most Pts in Loss", "Eric", "149.64 PTS (L vs Robert)", "$10"),
+]
+
+summary_cards = []
+for idx, (mgr, amt, wks) in enumerate(bounty_totals, 1):
+    border = "border-2 border-amber-500/60 bg-amber-950/30" if idx == 1 else "border border-emerald-500/30 bg-slate-950"
+    amt_cls = "text-amber-400" if idx == 1 else "text-emerald-400"
+    crown = "👑 " if idx == 1 else ""
+    summary_cards.append(f"""          <div class="{border} rounded-xl p-3 flex items-center justify-between gap-2 shadow">
+            <div>
+              <div class="font-black text-white text-sm">{crown}{mgr}</div>
+              <div class="text-[10px] font-mono text-slate-400">{wks}</div>
+            </div>
+            <span class="text-xl font-athletic font-bold {amt_cls}">${amt}</span>
+          </div>""")
+
+ledger_rows = []
+for wk, cat, winner, stat, payout in bounty_ledger:
+    hi = "bg-emerald-950/20" if wk == 14 else ""
+    ledger_rows.append(f"""                <tr class="border-b border-slate-800/60 {hi} hover:bg-slate-800/30">
+                  <td class="py-2 px-3 font-mono font-bold text-amber-400">Wk {wk}</td>
+                  <td class="py-2 px-3 text-slate-300">{cat}</td>
+                  <td class="py-2 px-3 font-bold text-white">{winner}</td>
+                  <td class="py-2 px-3 text-slate-400 hidden sm:table-cell">{stat}</td>
+                  <td class="py-2 px-3 font-mono font-black text-emerald-400 text-right">{payout}</td>
                 </tr>""")
 
-slide_2 = f"""      <!-- SLIDE 2: FINAL $10 WEEKLY BOUNTY -->
+slide_2 = f"""      <!-- SLIDE 2: COMPLETE 2026 WEEKLY BOUNTY LEDGER (WEEKS 1–14) -->
       <section id="wk14-slide-2" class="slide space-y-4 animate-fade">
-        <div class="bg-gradient-to-r from-emerald-950/80 via-slate-900 to-teal-950/60 border border-emerald-500/40 rounded-2xl p-5 shadow-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="bg-gradient-to-r from-emerald-950/80 via-slate-900 to-amber-950/50 border border-emerald-500/40 rounded-2xl p-5 shadow-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <div class="inline-flex items-center gap-1.5 bg-emerald-500 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider mb-1">
-              FINAL REGULAR SEASON BOUNTY • MOST POINTS IN A LOSS
+              FINAL 2026 SEASON PAYOUTS • ALL 14 WEEKLY BOUNTIES COMPLETE
             </div>
-            <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">💵 $10 Bounty: Eric Cashes on 149.64-PT Heartbreak!</h2>
-            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Eric's 149.64 losing score laps the field by 39.68 points to win the final weekly cash bounty of 2026!</p>
+            <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">💵 2026 Weekly Bounty Winners ($140 Total)</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">All 14 regular-season $10 weekly bounties are in the books! iRob leads all managers with $30 won.</p>
           </div>
-          <span class="text-xs bg-slate-950 border border-emerald-500/30 text-emerald-400 font-mono font-bold px-3 py-1 rounded-lg">14 of 14 Bounties Paid!</span>
+          <span class="text-xs bg-slate-950 border border-emerald-500/40 text-emerald-400 font-mono font-black px-3 py-1 rounded-lg">$140 Paid Out</span>
         </div>
 
+        <!-- TOP SUMMARY: TOTAL WON BY MANAGER -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-extrabold text-white uppercase tracking-wider">💰 Total Bounty Cash Won (Season Leaderboard)</h3>
+            <span class="text-[11px] font-mono text-slate-400">7 Managers Cashed • $140 Total</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5">
+{chr(10).join(summary_cards)}
+          </div>
+        </div>
+
+        <!-- FULL WEEKS 1-14 LEDGER -->
         <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl">
           <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
-            <h3 class="text-sm font-extrabold text-white uppercase tracking-wider">Week 14 Losing Scores Leaderboard</h3>
-            <span class="text-xs text-emerald-400 font-mono font-bold">Eric Wins by +39.68 PTS</span>
+            <h3 class="text-sm font-extrabold text-white uppercase tracking-wider">Complete Week 1 – Week 14 Bounty Ledger</h3>
+            <span class="text-xs text-emerald-400 font-mono font-bold">14 of 14 Final</span>
           </div>
-          <table class="w-full text-xs">
-            <thead class="bg-slate-950/80 text-slate-400 uppercase font-mono text-[10px]">
-              <tr>
-                <th class="py-2.5 px-3 text-left">Rank</th>
-                <th class="py-2.5 px-3 text-left">Franchise</th>
-                <th class="py-2.5 px-3 text-left">Manager</th>
-                <th class="py-2.5 px-3 text-right">Losing Score</th>
-              </tr>
-            </thead>
-            <tbody>
-{chr(10).join(loss_rows)}
-            </tbody>
-          </table>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs">
+              <thead class="bg-slate-950/80 text-slate-400 uppercase font-mono text-[10px]">
+                <tr>
+                  <th class="py-2.5 px-3 text-left">Week</th>
+                  <th class="py-2.5 px-3 text-left">Bounty Category</th>
+                  <th class="py-2.5 px-3 text-left">Winner</th>
+                  <th class="py-2.5 px-3 text-left hidden sm:table-cell">Winning Performance</th>
+                  <th class="py-2.5 px-3 text-right">Payout</th>
+                </tr>
+              </thead>
+              <tbody>
+{chr(10).join(ledger_rows)}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>"""
 
@@ -601,59 +655,7 @@ slide_7 = f"""      <!-- SLIDE 7: OFFICIAL $45 PICK-EM CHAMPION -->
       </section>"""
 
 # -------------------------------------------------------------
-# SLIDE 8: WEEK 14 BOOMS & BUSTS
-# -------------------------------------------------------------
-starters_only = [p for p in w14["all_player_scores"] if p["starter"]]
-booms = sorted(starters_only, key=lambda x: x["pts"], reverse=True)[:8]
-busts = sorted(starters_only, key=lambda x: x["pts"])[:8]
-
-boom_cards = "\n".join([f"""            <div class="p-3 rounded-xl bg-slate-950 border border-emerald-500/30 flex items-center justify-between">
-              <div>
-                <div class="font-bold text-white text-xs">{p['name']} <span class="text-slate-400 font-normal">({p['pos']} • {p['team']})</span></div>
-                <div class="text-[11px] text-slate-400">Started by <span class="text-emerald-400 font-semibold">{p['manager']}</span></div>
-              </div>
-              <span class="font-mono font-black text-emerald-400 text-sm">{p['pts']:.2f}</span>
-            </div>""" for p in booms])
-
-bust_cards = "\n".join([f"""            <div class="p-3 rounded-xl bg-slate-950 border border-red-500/30 flex items-center justify-between">
-              <div>
-                <div class="font-bold text-white text-xs">{p['name']} <span class="text-slate-400 font-normal">({p['pos']} • {p['team']})</span></div>
-                <div class="text-[11px] text-slate-400">Started by <span class="text-red-400 font-semibold">{p['manager']}</span></div>
-              </div>
-              <span class="font-mono font-black text-red-400 text-sm">{p['pts']:.2f}</span>
-            </div>""" for p in busts])
-
-slide_8 = f"""      <!-- SLIDE 8: BOOMS & BUSTS -->
-      <section id="wk14-slide-8" class="slide space-y-4 animate-fade">
-        <div class="bg-gradient-to-r from-emerald-950/70 via-slate-900 to-red-950/70 border border-slate-700 rounded-2xl p-5 shadow-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div>
-            <div class="inline-flex items-center gap-1.5 bg-amber-500 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider mb-1">
-              WEEK 14 FINALE SUPERLATIVES • STARTERS ONLY
-            </div>
-            <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">💥 Week 14 Booms &amp; Busts</h2>
-            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">JSN (38.60), Chuba Hubbard (38.50), and Josh Allen (36.14) erupt while Buffalo DEF (-4.00) &amp; DeVonta Smith (0.00) tank!</p>
-          </div>
-          <div class="flex items-center gap-1.5">
-            <button id="btn-filter-all" onclick="filterBoomBust('all')" class="px-2.5 py-1 text-xs font-bold rounded-lg bg-amber-500 text-slate-950 transition">All</button>
-            <button id="btn-filter-booms" onclick="filterBoomBust('booms')" class="px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-900 text-slate-400 hover:text-white transition">🚀 Booms</button>
-            <button id="btn-filter-busts" onclick="filterBoomBust('busts')" class="px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-900 text-slate-400 hover:text-white transition">💀 Busts</button>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div id="col-booms" class="bg-slate-900 border border-emerald-500/30 rounded-2xl p-4 space-y-2.5 shadow-xl">
-            <h3 class="text-sm font-extrabold text-emerald-400 uppercase tracking-wider">🚀 Top 8 Finale Explosions</h3>
-{boom_cards}
-          </div>
-          <div id="col-busts" class="bg-slate-900 border border-red-500/30 rounded-2xl p-4 space-y-2.5 shadow-xl">
-            <h3 class="text-sm font-extrabold text-red-400 uppercase tracking-wider">💀 Top 8 Finale Duds</h3>
-{bust_cards}
-          </div>
-        </div>
-      </section>"""
-
-# -------------------------------------------------------------
-# SLIDE 9: WEEK 14 SCOREBOARD & BOX SCORES
+# SLIDE 8: WEEK 14 SCOREBOARD & BOX SCORES (Booms & Busts removed)
 # -------------------------------------------------------------
 matchup_cards = []
 for m in matchups:
@@ -694,8 +696,8 @@ for m in matchups:
             </div>
           </div>""")
 
-slide_9 = f"""      <!-- SLIDE 9: WEEK 14 SCOREBOARD -->
-      <section id="wk14-slide-9" class="slide space-y-4 animate-fade">
+slide_8 = f"""      <!-- SLIDE 8: WEEK 14 SCOREBOARD -->
+      <section id="wk14-slide-8" class="slide space-y-4 animate-fade">
         <div class="bg-gradient-to-r from-slate-900 via-indigo-950/60 to-slate-900 border border-indigo-500/40 rounded-2xl p-5 shadow-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <div class="inline-flex items-center gap-1.5 bg-indigo-500 text-white text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider mb-1">
@@ -712,22 +714,22 @@ slide_9 = f"""      <!-- SLIDE 9: WEEK 14 SCOREBOARD -->
       </section>"""
 
 # -------------------------------------------------------------
-# SLIDE 10: OFFICIAL 2026 FFUC PLAYOFF BRACKET (WEEK 15 ROUND 1!)
+# SLIDE 9: OFFICIAL 2026 FFUC PLAYOFF BRACKET (RESEEDED ROUND 2!)
 # -------------------------------------------------------------
-slide_10 = """      <!-- SLIDE 10: OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 1) -->
-      <section id="wk14-slide-10" class="slide space-y-4 animate-fade">
+slide_9 = """      <!-- SLIDE 9: OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 1) -->
+      <section id="wk14-slide-9" class="slide space-y-4 animate-fade">
         <div class="bg-gradient-to-r from-amber-500/25 via-slate-900 to-emerald-500/20 border-2 border-amber-500/60 rounded-2xl p-5 shadow-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <div class="inline-flex items-center gap-1.5 bg-amber-500 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider mb-1">
-              🏆 OFFICIAL 2026 FFUC POSTSEASON • WEEK 15 ROUND 1
+              🏆 OFFICIAL 2026 FFUC POSTSEASON • RESEEDED BRACKET
             </div>
             <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">🏆 Official 6-Team Playoff Bracket</h2>
-            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Win or go home! #1 Arnulfo &amp; #2 iRob enjoy Round 1 Byes while four contenders clash for Semifinal spots!</p>
+            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Win or go home! Round 2 reseeds: #1 Arnulfo plays the lowest advancing seed &amp; #2 iRob plays the highest advancing seed!</p>
           </div>
           <span class="text-xs bg-emerald-500 text-slate-950 font-mono font-black px-3 py-1 rounded-lg">ROUND 1 LIVE NOW</span>
         </div>
 
-        <!-- FIRST-ROUND BYES -->
+        <!-- FIRST-ROUND BYES (RESEEDED SEMIFINALS) -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="bg-gradient-to-br from-amber-950/50 via-slate-900 to-slate-900 border-2 border-amber-500/60 rounded-2xl p-4 shadow-xl">
             <div class="flex items-center justify-between mb-1.5">
@@ -735,7 +737,7 @@ slide_10 = """      <!-- SLIDE 10: OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 
               <span class="text-xs font-mono font-bold text-amber-400">11-3 • 1,825.36 PF</span>
             </div>
             <h3 class="text-lg font-black text-white">MyDakMakesHerWaddle <span class="text-amber-400 text-sm font-semibold">(Arnulfo)</span></h3>
-            <p class="text-xs text-slate-300 mt-1">Awaits the winner of <strong class="text-white">#4 Herrador vs #5 Joey</strong> in Week 16 Semifinals!</p>
+            <p class="text-xs text-slate-300 mt-1">Plays the <strong class="text-amber-300">LOWEST remaining seed</strong> in Round 2 (Week 16 Semifinals) — #6 Franky if he upsets Mark, else #5 Joey if he upsets Herrador, else #4 Herrador.</p>
           </div>
           <div class="bg-gradient-to-br from-emerald-950/50 via-slate-900 to-slate-900 border-2 border-emerald-500/50 rounded-2xl p-4 shadow-xl">
             <div class="flex items-center justify-between mb-1.5">
@@ -743,18 +745,21 @@ slide_10 = """      <!-- SLIDE 10: OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 
               <span class="text-xs font-mono font-bold text-emerald-400">10-4 • 1,805.00 PF</span>
             </div>
             <h3 class="text-lg font-black text-white">Njigbas in Paris <span class="text-emerald-400 text-sm font-semibold">(iRob)</span></h3>
-            <p class="text-xs text-slate-300 mt-1">Awaits the winner of <strong class="text-white">#3 Mark vs #6 Franky</strong> in Week 16 Semifinals!</p>
+            <p class="text-xs text-slate-300 mt-1">Plays the <strong class="text-emerald-300">HIGHEST remaining seed</strong> in Round 2 (Week 16 Semifinals) — #3 Mark if he beats Franky, else #4 Herrador if he beats Joey, else #5 Joey.</p>
           </div>
         </div>
 
         <!-- ROUND 1 QUARTERFINALS (WEEK 15) -->
         <div class="space-y-3">
-          <h3 class="text-sm font-extrabold text-amber-400 uppercase tracking-wider px-1">⚔️ Week 15 Quarterfinals (Win or Go Home)</h3>
+          <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+            <h3 class="text-sm font-extrabold text-amber-400 uppercase tracking-wider">⚔️ Week 15 Quarterfinals (Win or Go Home)</h3>
+            <span class="text-[11px] font-mono text-slate-400">Round 2 Reseeds: #1 vs Lowest • #2 vs Highest</span>
+          </div>
 
           <div class="bg-slate-900 border-2 border-cyan-500/50 rounded-2xl p-5 shadow-2xl space-y-3">
             <div class="flex items-center justify-between text-xs font-mono">
               <span class="px-2.5 py-0.5 rounded bg-cyan-500 text-slate-950 font-black">QUARTERFINAL #1 • #4 vs #5</span>
-              <span class="text-slate-400">Winner faces #1 Arnulfo</span>
+              <span class="text-slate-400">Reseeded in Round 2</span>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div class="p-3.5 rounded-xl bg-slate-950 border border-cyan-500/30">
@@ -773,7 +778,7 @@ slide_10 = """      <!-- SLIDE 10: OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 
           <div class="bg-slate-900 border-2 border-purple-500/50 rounded-2xl p-5 shadow-2xl space-y-3">
             <div class="flex items-center justify-between text-xs font-mono">
               <span class="px-2.5 py-0.5 rounded bg-purple-500 text-white font-black">QUARTERFINAL #2 • #3 vs #6</span>
-              <span class="text-slate-400">Winner faces #2 iRob</span>
+              <span class="text-slate-400">Reseeded in Round 2</span>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div class="p-3.5 rounded-xl bg-slate-950 border border-purple-500/30">
@@ -806,7 +811,7 @@ slide_10 = """      <!-- SLIDE 10: OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 
         </div>
       </section>"""
 
-# Assemble Deck 14 HTML
+# Assemble Deck 14 HTML (10 slides)
 deck_wk14_html = f"""    <!-- ========================================== -->
     <!-- DECK 14: WEEK 14 FINALE & PLAYOFFS (ACTIVE) -->
     <!-- ========================================== -->
@@ -830,8 +835,6 @@ deck_wk14_html = f"""    <!-- ========================================== -->
 {slide_8}
 
 {slide_9}
-
-{slide_10}
     </div>"""
 
 print("Reading index.html...")
@@ -921,8 +924,11 @@ elif '<div id="deck-wk13">' in html:
         1
     )
 
-# F. Update default currentEdition to wk14
+# F. Update default currentEdition to wk14 and initial slide indicator to 1 / 10
 html, n_ed = re.subn(r"let currentEdition = 'wk\d+';", "let currentEdition = 'wk14';", html, count=1)
+html = re.sub(r'const totalSlides = \d+;', 'const totalSlides = 10;', html, count=1)
+html = html.replace('id="slideIndicator" class="text-xs font-mono font-semibold text-amber-400 px-2 whitespace-nowrap">Slide 1 / 11</span>', 'id="slideIndicator" class="text-xs font-mono font-semibold text-amber-400 px-2 whitespace-nowrap">Slide 1 / 10</span>')
+html = re.sub(r'(<span id="bottomSlideIndicator"[^>]*>\s*)Slide 1 / \d+', r'\g<1>Slide 1 / 10', html)
 print(f"Updated currentEdition: {n_ed}")
 
 # G. Update copySleeperBlast for Playoff Kickoff!
@@ -930,10 +936,10 @@ old_blast_pattern = r'function copySleeperBlast\(\) \{.*?(?=function switchVoice
 new_blast_func = """function copySleeperBlast() {
       const blast = `🏆 F.F.U.C. PLAYOFFS WEEK IS HERE! OFFICIAL BRACKET & FINALE REPORT LIVE! 🏆
 
-🔥 OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 1):
-• BYES: #1 Arnulfo (11-3) & #2 iRob (10-4)
-• QUARTERFINAL #1: #4 Herrador (7-7, #1 PF at 1,836.9) vs #5 Joey (7-7) — Winner plays #1 Arnulfo!
-• QUARTERFINAL #2: #3 Mark (8-6) vs #6 Franky (6-8, 1,802.3 PF) — Winner plays #2 iRob!
+🔥 OFFICIAL 2026 PLAYOFF BRACKET (WEEK 15 ROUND 1 • RESEEDED):
+• BYES: #1 Arnulfo (11-3, plays lowest advancing seed) & #2 iRob (10-4, plays highest advancing seed)
+• QUARTERFINAL #1: #4 Herrador (7-7, #1 PF at 1,836.9) vs #5 Joey (7-7)
+• QUARTERFINAL #2: #3 Mark (8-6) vs #6 Franky (6-8, 1,802.3 PF)
 
 🎯 OFFICIAL $45 NFL PICK-EM CHAMPION:
 • iRob (irobgarza16) wins the full $45 pot with 141.0 PTS (4 pts clear of Robert)!
