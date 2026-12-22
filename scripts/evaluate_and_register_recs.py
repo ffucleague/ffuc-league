@@ -11,7 +11,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 SERVER_HOST = "192.168.86.67"
 SSH_USER = "mark"
 OLLAMA_URL = f"http://{SERVER_HOST}:11434"
-VISION_MODEL = "qwen3-vl:32b"
+VISION_MODEL = "qwen4:latest"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECS_DIR = os.path.join(BASE_DIR, "scratch", "recs_clips")

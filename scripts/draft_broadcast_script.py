@@ -28,7 +28,7 @@ def load_config():
 config = load_config()
 ai_endpoints = config.get("ai_endpoints", {})
 DEFAULT_OLLAMA_URL = ai_endpoints.get("ollama_url", "http://192.168.86.67:11434")
-DEFAULT_MODEL = ai_endpoints.get("default_broadcast_model", "qwen3-vl:32b")
+DEFAULT_MODEL = ai_endpoints.get("default_broadcast_model", "qwen4:latest")
 DEFAULT_VOICE = ai_endpoints.get("default_broadcast_voice", "male_01.wav")
 LEAGUE_ID = config.get("league_id", "1389724575532613632")
 

@@ -21,7 +21,7 @@ with open(frame_path, 'rb') as f:
     b64 = base64.b64encode(f.read()).decode('utf-8')
 
 payload = {
-    'model': 'qwen3-vl:32b',
+    'model': 'qwen4:latest',
     'prompt': 'Who is in this frame and what are they doing? Is it suitable for a face swap? Provide verdict: [APPROVED] or [REJECTED].',
     'stream': False,
     'options': {'num_ctx': 4096, 'num_predict': 400, 'temperature': 0.1},

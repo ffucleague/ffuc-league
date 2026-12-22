@@ -21,7 +21,7 @@ HISTORY_PATH = os.path.join(TEMPLATES_DIR, "history.json")
 SERVER_HOST = "192.168.86.67"
 SSH_USER = "mark"
 OLLAMA_URL = f"http://{SERVER_HOST}:11434"
-VISION_MODEL = "qwen3-vl:32b"
+VISION_MODEL = "qwen4:latest"
 CONTAINER_NAME = "732881ac44a7"
 CONTAINER_TEMPLATE_DIR = "/facefusion/meme_templates"
 

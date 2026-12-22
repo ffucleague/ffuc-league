@@ -8,7 +8,7 @@ with open(img_path, 'rb') as f:
     b64 = base64.b64encode(f.read()).decode('utf-8')
 
 payload = {
-    'model': 'qwen3-vl:32b',
+    'model': 'qwen4:latest',
     'prompt': 'Briefly describe who is in this image, where their face is, and if their face is clear or blurry. Is it suitable for a face swap?',
     'stream': False,
     'options': {'num_ctx': 2048, 'num_predict': 100, 'temperature': 0.2},

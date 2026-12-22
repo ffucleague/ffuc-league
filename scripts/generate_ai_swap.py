@@ -18,13 +18,13 @@ if os.path.exists(CONFIG_PATH):
 ai_cfg = config.get("ai_endpoints", {})
 SERVER_HOST = ai_cfg.get("server_host", "192.168.86.67")
 OLLAMA_URL = ai_cfg.get("ollama_url", f"http://{SERVER_HOST}:11434")
-DEFAULT_VISION_MODEL = ai_cfg.get("default_vision_model", "qwen3-vl:32b")
+DEFAULT_VISION_MODEL = ai_cfg.get("default_vision_model", "qwen4:latest")
 LIVEPORTRAIT_URL = ai_cfg.get("liveportrait_url", f"http://{SERVER_HOST}:8890")
 SSH_USER = "mark"
 
 def query_vision_model(prompt, image_paths=None, model=DEFAULT_VISION_MODEL, timeout=120):
     """
-    Queries the default Qwen3-VL:32B vision model on Ollama (http://192.168.86.67:11434)
+    Queries the default qwen4:latest vision model on Ollama (http://192.168.86.67:11434)
     Supports multimodal input (images + text instructions).
     """
     print(f"\n🧠 Consulting Vision AI ({model}) at {OLLAMA_URL}...")
@@ -64,7 +64,7 @@ def query_vision_model(prompt, image_paths=None, model=DEFAULT_VISION_MODEL, tim
 
 def analyze_meme_candidate(source_face, meme_template, model=DEFAULT_VISION_MODEL):
     """
-    Uses Qwen3-VL:32B to evaluate the source manager face and meme video/gif template
+    Uses qwen4:latest to evaluate the source manager face and meme video/gif template
     for face-swap suitability, expression matching, and comedic impact.
     """
     prompt = (
@@ -102,7 +102,7 @@ def convert_video_to_gif(video_path, gif_path=None, fps=15, width=480):
 def run_liveportrait_swap(source_image, driving_video, output_name, make_gif=True, vision_check=True):
     """
     Executes portrait animation using LivePortrait WebUI at http://192.168.86.67:8890
-    Optionally evaluates inputs with Qwen3-VL:32B and creates matching GIF.
+    Optionally evaluates inputs with qwen4:latest and creates matching GIF.
     """
     os.makedirs(VIDEO_DIR, exist_ok=True)
     clean_out = output_name.replace('.mp4', '').replace('.gif', '')
@@ -217,7 +217,7 @@ if __name__ == "__main__":
     parser.add_argument("--output", default="ai_meme", help="Output name without extension")
     parser.add_argument("--model", default=DEFAULT_VISION_MODEL, help=f"Vision model name (default: {DEFAULT_VISION_MODEL})")
     parser.add_argument("--no-gif", action="store_true", help="Skip converting MP4 to GIF")
-    parser.add_argument("--analyze", action="store_true", help="Analyze inputs using Qwen3-VL:32B vision AI")
+    parser.add_argument("--analyze", action="store_true", help="Analyze inputs using qwen4:latest vision AI")
     parser.add_argument("--list-managers", action="store_true", help="List all downloaded manager photos")
     parser.add_argument("--check-status", action="store_true", help="Check status of LivePortrait WebUI and Ollama Vision AI")
     

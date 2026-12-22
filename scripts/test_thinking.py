@@ -7,7 +7,7 @@ with open(img_path, 'rb') as f:
     b64 = base64.b64encode(f.read()).decode('utf-8')
 
 payload = {
-    'model': 'qwen3-vl:32b',
+    'model': 'qwen4:latest',
     'prompt': 'Is the face in this hallway sprint frame clear enough for FaceFusion? Answer in one word: YES or NO.',
     'stream': False,
     'options': {'num_ctx': 4096, 'num_predict': 500, 'temperature': 0.1},

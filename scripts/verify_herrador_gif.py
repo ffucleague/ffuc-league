@@ -10,7 +10,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 SERVER_HOST = "192.168.86.67"
 SSH_USER = "mark"
 OLLAMA_URL = f"http://{SERVER_HOST}:11434"
-MODEL = "qwen3-vl:32b"
+MODEL = "qwen4:latest"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIDEO_DIR = os.path.join(BASE_DIR, "assets", "video")

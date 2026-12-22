@@ -11,7 +11,7 @@ from meme_engine import add_template
 SERVER_HOST = "192.168.86.67"
 SSH_USER = "mark"
 OLLAMA_URL = f"http://{SERVER_HOST}:11434"
-VISION_MODEL = "qwen3-vl:32b"
+VISION_MODEL = "qwen4:latest"
 
 # Download /tmp/sparrow.mp4 and /tmp/sparrow_frame.jpg
 local_mp4 = "scratch/recs_clips/jack_sparrow_run.mp4"

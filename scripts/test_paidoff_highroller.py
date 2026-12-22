@@ -7,7 +7,7 @@ with open(img_path, 'rb') as f:
     b64 = base64.b64encode(f.read()).decode('utf-8')
 
 payload = {
-    'model': 'qwen3-vl:32b',
+    'model': 'qwen4:latest',
     'prompt': 'Is this frame from Michael Torpey (Paid Off) celebrating with money suitable for High Roller Champion ($10 weekly winner)? Evaluate face swap and comedic vibe.',
     'stream': False,
     'options': {'num_ctx': 4096, 'num_predict': 1024, 'temperature': 0.1},
