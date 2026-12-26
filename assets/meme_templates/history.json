@@ -124,5 +124,19 @@
       "template_id": "phoebe_running",
       "manager": "joey"
     }
+  },
+  "week_15": {
+    "high_roller": {
+      "template_id": "mason_ramsey_dance",
+      "manager": "herrador"
+    },
+    "heartbreak": {
+      "template_id": "michael_scott_heartbreak",
+      "manager": "alex"
+    },
+    "toilet_runner": {
+      "template_id": "indiana_jones_boulder",
+      "manager": "mark"
+    }
   }
 }

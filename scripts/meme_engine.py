@@ -22,7 +22,7 @@ SERVER_HOST = "192.168.86.67"
 SSH_USER = "mark"
 OLLAMA_URL = f"http://{SERVER_HOST}:11434"
 VISION_MODEL = "qwen4:latest"
-CONTAINER_NAME = "732881ac44a7"
+CONTAINER_NAME = "facefusion-cpu"
 CONTAINER_TEMPLATE_DIR = "/facefusion/meme_templates"
 
 def load_catalog():

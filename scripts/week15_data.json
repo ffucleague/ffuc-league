@@ -1,0 +1,1141 @@
+{
+  "leg": 16,
+  "standings": [
+    {
+      "roster_id": 7,
+      "manager_name": "Arnulfo",
+      "team_name": "MyDakMakesHerWaddle",
+      "username": "AEscamilla94",
+      "wins": 11,
+      "losses": 3,
+      "fpts": 1825.36,
+      "fpts_against": 1613.88,
+      "faab_remaining": 3
+    },
+    {
+      "roster_id": 8,
+      "manager_name": "iRob",
+      "team_name": "Njigbas in Paris",
+      "username": "irobgarza16",
+      "wins": 10,
+      "losses": 4,
+      "fpts": 1805.0,
+      "fpts_against": 1722.98,
+      "faab_remaining": 0
+    },
+    {
+      "roster_id": 1,
+      "manager_name": "Mark",
+      "team_name": "CountryRoads,Take Mahomes",
+      "username": "fattymcfatty",
+      "wins": 8,
+      "losses": 6,
+      "fpts": 1646.9,
+      "fpts_against": 1561.6,
+      "faab_remaining": 10
+    },
+    {
+      "roster_id": 6,
+      "manager_name": "Herrador",
+      "team_name": "Brock To The Future",
+      "username": "DirtyDirties",
+      "wins": 7,
+      "losses": 7,
+      "fpts": 1836.92,
+      "fpts_against": 1674.64,
+      "faab_remaining": 19
+    },
+    {
+      "roster_id": 2,
+      "manager_name": "Joey",
+      "team_name": "TheGreatSwagsby",
+      "username": "TheGreatSwagsby",
+      "wins": 7,
+      "losses": 7,
+      "fpts": 1587.48,
+      "fpts_against": 1676.12,
+      "faab_remaining": 2
+    },
+    {
+      "roster_id": 4,
+      "manager_name": "Franky",
+      "team_name": "CULT OF THE LAMB",
+      "username": "ChanciscoFravez",
+      "wins": 6,
+      "losses": 8,
+      "fpts": 1802.26,
+      "fpts_against": 1779.28,
+      "faab_remaining": 0
+    },
+    {
+      "roster_id": 10,
+      "manager_name": "Robert",
+      "team_name": "WE NOT GOIN\u2019 BACK 2 BACK",
+      "username": "YaBoyRoZ",
+      "wins": 6,
+      "losses": 8,
+      "fpts": 1729.42,
+      "fpts_against": 1723.0,
+      "faab_remaining": 10
+    },
+    {
+      "roster_id": 9,
+      "manager_name": "Alex",
+      "team_name": "League Median Advocate \ud83d\uddf3",
+      "username": "abarrera731",
+      "wins": 6,
+      "losses": 8,
+      "fpts": 1689.94,
+      "fpts_against": 1722.92,
+      "faab_remaining": 1
+    },
+    {
+      "roster_id": 5,
+      "manager_name": "Eric",
+      "team_name": "Show me dem TDs",
+      "username": "emedina13",
+      "wins": 5,
+      "losses": 9,
+      "fpts": 1616.44,
+      "fpts_against": 1663.8,
+      "faab_remaining": 24
+    },
+    {
+      "roster_id": 3,
+      "manager_name": "Pedro",
+      "team_name": "I Didn\u2019t Hear No Bell",
+      "username": "GuyNamedPedro",
+      "wins": 4,
+      "losses": 10,
+      "fpts": 1344.36,
+      "fpts_against": 1745.86,
+      "faab_remaining": 0
+    }
+  ],
+  "w15_results": [
+    {
+      "matchup_id": 1,
+      "winner": {
+        "roster_id": 6,
+        "manager_name": "Herrador",
+        "team_name": "Brock To The Future",
+        "points": 160.26,
+        "starters": [
+          "12522",
+          "9506",
+          "6790",
+          "7564",
+          "7525",
+          "11604",
+          "7594",
+          "9753",
+          "5119",
+          "PIT"
+        ],
+        "starters_points": [
+          18.76,
+          21.3,
+          14.5,
+          22.6,
+          17.9,
+          15.5,
+          24.5,
+          7.2,
+          9.0,
+          9.0
+        ]
+      },
+      "loser": {
+        "roster_id": 2,
+        "manager_name": "Joey",
+        "team_name": "TheGreatSwagsby",
+        "points": 132.48,
+        "starters": [
+          "1166",
+          "8151",
+          "4034",
+          "2216",
+          "7569",
+          "8111",
+          "11576",
+          "12514",
+          "11792",
+          "SF"
+        ],
+        "starters_points": [
+          20.78,
+          24.3,
+          24.7,
+          13.1,
+          6.2,
+          4.2,
+          19.1,
+          3.1,
+          7.0,
+          10.0
+        ]
+      },
+      "margin": 27.78
+    },
+    {
+      "matchup_id": 2,
+      "winner": {
+        "roster_id": 4,
+        "manager_name": "Franky",
+        "team_name": "CULT OF THE LAMB",
+        "points": 132.24,
+        "starters": [
+          "11560",
+          "8138",
+          "11586",
+          "6786",
+          "11632",
+          "12518",
+          "8144",
+          "12490",
+          "12185",
+          "CLE"
+        ],
+        "starters_points": [
+          32.04,
+          11.5,
+          22.4,
+          3.1,
+          18.4,
+          8.5,
+          17.9,
+          13.4,
+          2.0,
+          3.0
+        ]
+      },
+      "loser": {
+        "roster_id": 1,
+        "manager_name": "Mark",
+        "team_name": "CountryRoads,Take Mahomes",
+        "points": 94.28,
+        "starters": [
+          "4892",
+          "4866",
+          "7588",
+          "9997",
+          "12519",
+          "4217",
+          "10229",
+          "12718",
+          "11786",
+          "GB"
+        ],
+        "starters_points": [
+          5.88,
+          6.6,
+          8.8,
+          7.4,
+          18.2,
+          11.8,
+          1.7,
+          13.9,
+          12.0,
+          8.0
+        ]
+      },
+      "margin": 37.96
+    },
+    {
+      "matchup_id": 4,
+      "winner": {
+        "roster_id": 3,
+        "manager_name": "Pedro",
+        "team_name": "I Didn\u2019t Hear No Bell",
+        "points": 105.9,
+        "starters": [
+          "9228",
+          "8408",
+          "12527",
+          "12501",
+          "8146",
+          "5844",
+          "5995",
+          "1479",
+          "11533",
+          "0"
+        ],
+        "starters_points": [
+          30.5,
+          3.3,
+          20.5,
+          6.4,
+          15.7,
+          12.2,
+          10.0,
+          2.3,
+          5.0,
+          0.0
+        ]
+      },
+      "loser": {
+        "roster_id": 10,
+        "manager_name": "Robert",
+        "team_name": "WE NOT GOIN\u2019 BACK 2 BACK",
+        "points": 100.38,
+        "starters": [
+          "3163",
+          "5967",
+          "9509",
+          "11620",
+          "8112",
+          "12506",
+          "10213",
+          "7543",
+          "11539",
+          "SEA"
+        ],
+        "starters_points": [
+          6.58,
+          16.8,
+          10.0,
+          12.7,
+          0.0,
+          14.9,
+          8.5,
+          12.9,
+          11.0,
+          7.0
+        ]
+      },
+      "margin": 5.52
+    },
+    {
+      "matchup_id": 5,
+      "winner": {
+        "roster_id": 5,
+        "manager_name": "Eric",
+        "team_name": "Show me dem TDs",
+        "points": 99.94,
+        "starters": [
+          "4984",
+          "8155",
+          "6813",
+          "6794",
+          "8148",
+          "10859",
+          "12533",
+          "5872",
+          "7839",
+          "HOU"
+        ],
+        "starters_points": [
+          33.54,
+          5.4,
+          7.1,
+          15.4,
+          10.8,
+          3.8,
+          1.4,
+          7.5,
+          10.0,
+          5.0
+        ]
+      },
+      "loser": {
+        "roster_id": 9,
+        "manager_name": "Alex",
+        "team_name": "League Median Advocate \ud83d\uddf3",
+        "points": 99.5,
+        "starters": [
+          "6804",
+          "3198",
+          "8228",
+          "7547",
+          "11635",
+          "8130",
+          "12481",
+          "7526",
+          "3451",
+          "TB"
+        ],
+        "starters_points": [
+          27.3,
+          11.9,
+          3.9,
+          4.9,
+          2.8,
+          10.1,
+          18.7,
+          8.9,
+          6.0,
+          5.0
+        ]
+      },
+      "margin": 0.44
+    }
+  ],
+  "w15_byes": [
+    {
+      "roster_id": 7,
+      "manager_name": "Arnulfo",
+      "team_name": "MyDakMakesHerWaddle",
+      "points": 95.86,
+      "starters": [
+        "13269",
+        "5850",
+        "7611",
+        "13279",
+        "13298",
+        "1466",
+        "5947",
+        "8167",
+        "8259",
+        "CAR"
+      ],
+      "starters_points": [
+        28.96,
+        17.0,
+        14.4,
+        3.6,
+        4.6,
+        8.7,
+        0.0,
+        14.6,
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "roster_id": 8,
+      "manager_name": "iRob",
+      "team_name": "Njigbas in Paris",
+      "points": 136.58,
+      "starters": [
+        "8183",
+        "13345",
+        "9224",
+        "12526",
+        "6801",
+        "8131",
+        "9488",
+        "8137",
+        "6650",
+        "CIN"
+      ],
+      "starters_points": [
+        23.58,
+        16.2,
+        10.1,
+        31.6,
+        18.6,
+        3.0,
+        15.0,
+        11.5,
+        10.0,
+        -3.0
+      ]
+    }
+  ],
+  "w16_results": [
+    {
+      "matchup_id": 1,
+      "winner": {
+        "roster_id": 4,
+        "manager_name": "Franky",
+        "team_name": "CULT OF THE LAMB",
+        "points": 19.0,
+        "starters": [
+          "11560",
+          "8138",
+          "12490",
+          "6786",
+          "11632",
+          "12518",
+          "9487",
+          "8144",
+          "12185",
+          "MIN"
+        ],
+        "starters_points": [
+          7.4,
+          11.6,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "loser": {
+        "roster_id": 7,
+        "manager_name": "Arnulfo",
+        "team_name": "MyDakMakesHerWaddle",
+        "points": 12.66,
+        "starters": [
+          "13269",
+          "5850",
+          "7611",
+          "8167",
+          "12520",
+          "1466",
+          "9221",
+          "12512",
+          "8259",
+          "NYJ"
+        ],
+        "starters_points": [
+          0.0,
+          4.6,
+          0.0,
+          8.06,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "margin": 6.34
+    },
+    {
+      "matchup_id": 2,
+      "winner": {
+        "roster_id": 8,
+        "manager_name": "iRob",
+        "team_name": "Njigbas in Paris",
+        "points": 29.4,
+        "starters": [
+          "6770",
+          "13345",
+          "9224",
+          "9488",
+          "6801",
+          "8131",
+          "12526",
+          "8137",
+          "6650",
+          "CIN"
+        ],
+        "starters_points": [
+          0.0,
+          6.7,
+          0.0,
+          22.7,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "loser": {
+        "roster_id": 6,
+        "manager_name": "Herrador",
+        "team_name": "Brock To The Future",
+        "points": 26.9,
+        "starters": [
+          "12522",
+          "9506",
+          "6790",
+          "7564",
+          "7525",
+          "11604",
+          "7594",
+          "12507",
+          "5119",
+          "NO"
+        ],
+        "starters_points": [
+          0.0,
+          0.0,
+          21.0,
+          0.0,
+          5.9,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "margin": 2.5
+    },
+    {
+      "matchup_id": 3,
+      "winner": {
+        "roster_id": 1,
+        "manager_name": "Mark",
+        "team_name": "CountryRoads,Take Mahomes",
+        "points": 19.3,
+        "starters": [
+          "9229",
+          "7588",
+          "11655",
+          "9997",
+          "12519",
+          "4217",
+          "10229",
+          "11628",
+          "11786",
+          "JAX"
+        ],
+        "starters_points": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.7,
+          0.0,
+          0.0,
+          15.6,
+          0.0,
+          0.0
+        ]
+      },
+      "loser": {
+        "roster_id": 2,
+        "manager_name": "Joey",
+        "team_name": "TheGreatSwagsby",
+        "points": 2.8,
+        "starters": [
+          "1166",
+          "8151",
+          "4034",
+          "12514",
+          "7569",
+          "8111",
+          "11576",
+          "12495",
+          "11792",
+          "DET"
+        ],
+        "starters_points": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.8,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "margin": 16.5
+    },
+    {
+      "matchup_id": 4,
+      "winner": {
+        "roster_id": 10,
+        "manager_name": "Robert",
+        "team_name": "WE NOT GOIN\u2019 BACK 2 BACK",
+        "points": 29.3,
+        "starters": [
+          "3163",
+          "5967",
+          "7543",
+          "11620",
+          "13670",
+          "12506",
+          "8132",
+          "9225",
+          "11539",
+          "SEA"
+        ],
+        "starters_points": [
+          0.0,
+          0.0,
+          0.0,
+          8.6,
+          0.0,
+          0.0,
+          0.0,
+          12.7,
+          0.0,
+          8.0
+        ]
+      },
+      "loser": {
+        "roster_id": 9,
+        "manager_name": "Alex",
+        "team_name": "League Median Advocate \ud83d\uddf3",
+        "points": 22.2,
+        "starters": [
+          "6804",
+          "3198",
+          "8228",
+          "11635",
+          "7547",
+          "8130",
+          "8154",
+          "12481",
+          "7042",
+          "TB"
+        ],
+        "starters_points": [
+          17.2,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          5.0,
+          0.0
+        ]
+      },
+      "margin": 7.1
+    },
+    {
+      "matchup_id": 5,
+      "winner": {
+        "roster_id": 5,
+        "manager_name": "Eric",
+        "team_name": "Show me dem TDs",
+        "points": 35.14,
+        "starters": [
+          "4984",
+          "8155",
+          "6813",
+          "6794",
+          "8148",
+          "10859",
+          "12533",
+          "11625",
+          "7839",
+          "HOU"
+        ],
+        "starters_points": [
+          26.14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.0
+        ]
+      },
+      "loser": {
+        "roster_id": 3,
+        "manager_name": "Pedro",
+        "team_name": "I Didn\u2019t Hear No Bell",
+        "points": 14.5,
+        "starters": [
+          "7523",
+          "8408",
+          "12527",
+          "12501",
+          "8146",
+          "5844",
+          "5995",
+          "12499",
+          "6083",
+          "KC"
+        ],
+        "starters_points": [
+          0.0,
+          0.0,
+          0.0,
+          14.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "margin": 20.64
+    }
+  ],
+  "w16_byes": [],
+  "winners_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": 2,
+      "w": 6,
+      "t1": 6,
+      "t2": 2
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": 1,
+      "w": 4,
+      "t1": 4,
+      "t2": 1
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 7,
+      "t2": 4
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 8,
+      "t2": 6
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 1,
+      "t2": 2
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ],
+  "losers_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": 3,
+      "w": 10,
+      "t1": 3,
+      "t2": 10
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": 5,
+      "w": 9,
+      "t1": 5,
+      "t2": 9
+    },
+    {
+      "m": 3,
+      "p": 1,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 10,
+      "t2": 9,
+      "t2_from": {
+        "w": 2
+      },
+      "t1_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "p": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 3,
+      "t2": 5,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    }
+  ],
+  "pickem": [
+    {
+      "manager": "iRob",
+      "username": "irobgarza16",
+      "total15": 149.0,
+      "w15": 8.0,
+      "w16": 0.0,
+      "total16": 149.0,
+      "weeks": [
+        11.0,
+        11.0,
+        8.0,
+        9.0,
+        9.0,
+        8.0,
+        9.0,
+        10.0,
+        14.0,
+        11.0,
+        10.0,
+        11.0,
+        9.0,
+        11.0,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Herrador",
+      "username": "DirtyDirties",
+      "total15": 145.0,
+      "w15": 9.0,
+      "w16": 0.0,
+      "total16": 145.0,
+      "weeks": [
+        10.0,
+        10.0,
+        8.0,
+        10.0,
+        9.0,
+        9.0,
+        8.0,
+        10.0,
+        12.0,
+        11.0,
+        8.0,
+        11.0,
+        9.0,
+        11.0,
+        9.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Robert",
+      "username": "YaBoyRoZ",
+      "total15": 145.0,
+      "w15": 8.0,
+      "w16": 0.0,
+      "total16": 145.0,
+      "weeks": [
+        12.0,
+        11.0,
+        8.0,
+        10.0,
+        9.0,
+        8.0,
+        8.0,
+        11.0,
+        13.0,
+        9.0,
+        9.0,
+        11.0,
+        8.0,
+        10.0,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Arnulfo",
+      "username": "AEscamilla94",
+      "total15": 144.0,
+      "w15": 8.0,
+      "w16": 0.0,
+      "total16": 144.0,
+      "weeks": [
+        9.0,
+        10.0,
+        11.0,
+        10.0,
+        8.0,
+        10.0,
+        9.0,
+        8.0,
+        15.0,
+        8.0,
+        7.0,
+        12.0,
+        9.0,
+        10.0,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Joey",
+      "username": "TheGreatSwagsby",
+      "total15": 143.0,
+      "w15": 11.0,
+      "w16": 0.0,
+      "total16": 143.0,
+      "weeks": [
+        10.0,
+        9.0,
+        6.0,
+        9.0,
+        10.0,
+        9.0,
+        9.0,
+        7.0,
+        12.0,
+        9.0,
+        9.0,
+        10.0,
+        10.0,
+        13.0,
+        11.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Franky",
+      "username": "ChanciscoFravez",
+      "total15": 143.0,
+      "w15": 7.0,
+      "w16": 0.0,
+      "total16": 143.0,
+      "weeks": [
+        10.0,
+        11.0,
+        6.0,
+        10.0,
+        7.0,
+        10.0,
+        8.0,
+        9.0,
+        14.0,
+        10.0,
+        10.0,
+        11.0,
+        9.0,
+        11.0,
+        7.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Eric",
+      "username": "emedina13",
+      "total15": 140.0,
+      "w15": 8.0,
+      "w16": 0.0,
+      "total16": 140.0,
+      "weeks": [
+        11.0,
+        10.0,
+        7.0,
+        10.0,
+        8.0,
+        7.0,
+        8.0,
+        9.0,
+        12.0,
+        10.0,
+        8.0,
+        10.0,
+        9.0,
+        13.0,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Pedro",
+      "username": "GuyNamedPedro",
+      "total15": 139.0,
+      "w15": 8.0,
+      "w16": 0.0,
+      "total16": 139.0,
+      "weeks": [
+        10.0,
+        10.0,
+        9.0,
+        10.0,
+        8.0,
+        7.0,
+        7.0,
+        9.0,
+        14.0,
+        10.0,
+        9.0,
+        8.0,
+        9.0,
+        11.0,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Mark",
+      "username": "fattymcfatty",
+      "total15": 134.0,
+      "w15": 4.0,
+      "w16": 0.0,
+      "total16": 134.0,
+      "weeks": [
+        11.0,
+        9.0,
+        7.0,
+        10.0,
+        7.0,
+        8.0,
+        7.0,
+        13.0,
+        12.0,
+        9.0,
+        9.0,
+        13.0,
+        8.0,
+        7.0,
+        4.0,
+        0.0
+      ]
+    },
+    {
+      "manager": "Alex",
+      "username": "abarrera731",
+      "total15": 134.0,
+      "w15": 5.0,
+      "w16": 0.0,
+      "total16": 134.0,
+      "weeks": [
+        10.0,
+        11.0,
+        6.0,
+        9.0,
+        8.0,
+        9.0,
+        7.0,
+        12.0,
+        12.0,
+        8.0,
+        9.0,
+        9.0,
+        9.0,
+        10.0,
+        5.0,
+        0.0
+      ]
+    }
+  ]
+}
